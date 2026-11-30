@@ -980,6 +980,46 @@ const starz2 = new Video(
   "none",
   "versioning.html",
 );
+const versioning5 = new Video(
+  "video45",
+  "Social Media Clip (9:16)",
+  "Crave",
+  "Bell Media",
+  "Versioning",
+  `Social Media clip re-format with copyright placed over video as required by movie studio`,
+  true,
+  true,
+  true,
+  false,
+  false,
+  "0:19",
+  "Vimeo",
+  `<div style="padding:75% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1251184200?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="The Holiday -  Amanda Meets Graham (9:16)"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>`,
+  "November 29, 2026",
+  "none",
+  "none",
+  "versioning.html",
+);
+const versioning6 = new Video(
+  "video46",
+  "Social Media Clip (1:1)",
+  "Crave",
+  "Bell Media",
+  "Versioning",
+  `Social Media clip re-format with copyright placed over video as required by movie studio`,
+  true,
+  true,
+  true,
+  false,
+  false,
+  "0:19",
+  "Vimeo",
+  `<div style="padding:75% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1251184199?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="The Holiday - Amanda Meets Graham (1:1)"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>`,
+  "November 29, 2026",
+  "none",
+  "none",
+  "versioning.html",
+);
 const videoObjectArray = [
   tmn1,
   tmn2,
@@ -1030,6 +1070,8 @@ const videoObjectArray = [
   mpix3,
   starz2,
   bellLightsOn4,
+  versioning5,
+  versioning6,
 ];
 
 // Export the array to be used in other files
