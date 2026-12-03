@@ -2,7 +2,7 @@ import Video from "./video.js";
 
 const terminator = new Video(
   "video01",
-  "The Terminator",
+  "The Terminator - Starz Promo",
   "Starz",
   "Bell Media",
   "Promotions",
@@ -981,7 +981,7 @@ const starz2 = new Video(
   "versioning.html",
 );
 const versioning5 = new Video(
-  "video45",
+  "video47",
   "Social Media Clip (9:16)",
   "Crave",
   "Bell Media",
@@ -1001,7 +1001,7 @@ const versioning5 = new Video(
   "versioning.html",
 );
 const versioning6 = new Video(
-  "video46",
+  "video48",
   "Social Media Clip (1:1)",
   "Crave",
   "Bell Media",
@@ -1020,13 +1020,34 @@ const versioning6 = new Video(
   "none",
   "versioning.html",
 );
+const starz3 = new Video(
+  "video49",
+  "Office Space - Starz Promo",
+  "Starz",
+  "Bell Media",
+  "Promotions",
+  "Promo Producer",
+  true,
+  true,
+  true,
+  false,
+  false,
+  ":30",
+  "Vimeo",
+  `<div style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1251167536?autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="OFFICE SPACE STARZ"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+  `,
+  "January 1, 2004",
+  "none",
+  "none",
+  "promotions.html",
+);
 const videoObjectArray = [
-  tmn1,
+  spidermanStarz,
   tmn2,
   // hbo1,
   encore2,
+  tmn1,
   // encore5,
-  spidermanStarz,
   encore1,
   // encore3,
   // encore4,
@@ -1034,7 +1055,7 @@ const videoObjectArray = [
   // mlse6,
   mlse1,
   mlse2,
-  // mlse3,
+  mlse3,
   mlse4,
   mlse5,
   mlse7,
@@ -1044,6 +1065,8 @@ const videoObjectArray = [
   // movieent1,
   gb2,
   terminator,
+  starz3,
+  mpix3,
   mescape1,
   movieent2,
   xenophile1,
@@ -1056,7 +1079,6 @@ const videoObjectArray = [
   bpmtv2,
   personal1,
   personal2,
-
   bellLightsOn5,
   bellLightsOn3,
   motionDesign1,
@@ -1067,7 +1089,6 @@ const videoObjectArray = [
   versioning3,
   versioning4,
   mpix1,
-  mpix3,
   starz2,
   bellLightsOn4,
   versioning5,
