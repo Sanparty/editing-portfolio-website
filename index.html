@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DSP Portfolio</title>
+    <title>DSP Portfolio | Video Editor</title>
     <link
       rel="stylesheet"
       type="text/css"
@@ -34,113 +34,31 @@
       rel="stylesheet"
     />
 
-    <!-- Navigation loader (imports menu-data.js) -->
-    <script type="module" src="./js/components/menu.js"></script>
-    <script type="module" src="./js/components/video.js"></script>
-    <script type="module" src="./js/components/data.js"></script>
-    <script type="module" src="./js/main.js"></script>
-    <script type="module" src="./js/home.js"></script>
-
+    <!-- EmailJS SDK (must stay before email-overlay.js) -->
     <script
       type="text/javascript"
       src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
     ></script>
-    <script type="text/javascript">
-      (function () {
-        emailjs.init({
-          publicKey: "EVwDPvs94HElj1O62",
-        });
-      })();
-    </script>
-    <script type="text/javascript">
-      window.onload = function () {
-        document
-          .getElementById("contact-form")
-          .addEventListener("submit", function (event) {
-            event.preventDefault();
-            emailjs.sendForm("jman_web", "template_e28bu7j", this).then(
-              () => {
-                console.log("SUCCESS!");
-                var element = document.getElementById("result_good");
-                element.classList.remove("nodisplay");
-              },
-              (error) => {
-                console.log("FAILED...", error);
-                var element = document.getElementById("result_bad");
-                element.classList.remove("nodisplay");
-              },
-            );
-          });
-      };
-    </script>
+
+    <!-- Reusable UI Components -->
+    <script type="module" src="./js/components/menu.js"></script>
+    <script type="module" src="./js/components/email-overlay.js"></script>
+
+    <!-- Page Scripts -->
+    <script type="module" src="./js/components/video.js"></script>
+    <script type="module" src="./js/components/data.js"></script>
+    <script type="module" src="./js/main.js"></script>
+    <script type="module" src="./js/home.js"></script>
   </head>
 
   <body>
-    <!-- The overlay -->
+    <!-- The overlay (populated by menu.js) -->
     <div id="myNav" class="overlay">
-      <!-- Button to close the overlay navigation -->
       <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">×</a>
-
-      <!-- Overlay content populated dynamically by menu.js -->
       <div class="overlay-content"></div>
     </div>
 
-    <!-- The email overlay -->
-    <div id="myEmail" class="email_overlay fadeInUp-animation">
-      <div class="email_overlay-content">
-        <a
-          href="javascript:void(0)"
-          class="closebtn_email"
-          onclick="closeEmail()"
-          >×</a
-        >
-        <form id="contact-form" class="contact-form">
-          <fieldset id="fieldset-contact">
-            <legend>Contact Information</legend>
-            <label class="standard-label" for="lastName" value="name"
-              >Name:</label
-            >
-            <input
-              type="text"
-              id="contact-name"
-              name="lastName"
-              minlength="5"
-              required
-            />
-            <label class="standard-label" for="emailAddress">E-mail:</label>
-            <input
-              type="email"
-              id="contact-email"
-              name="emailAddress"
-              required
-            />
-          </fieldset>
-          <fieldset id="fieldset-message">
-            <legend>Message</legend>
-            <textarea
-              maxlength="240"
-              id="contact-message"
-              name="comment"
-              required
-              rows="5"
-              cols="30"
-            ></textarea>
-          </fieldset>
-          <input
-            type="submit"
-            id="send-message"
-            aria-label="Send Message"
-            value="Send Message"
-          />
-        </form>
-        <div id="result_good" class="nodisplay">
-          Your message has been received. Thanks for contacting me.
-        </div>
-        <div id="result_bad" class="nodisplay">
-          Sorry, your message did not send correctly. Please try again later.
-        </div>
-      </div>
-    </div>
+    <!-- #myEmail overlay is automatically injected here by email-overlay.js -->
 
     <div class="wrapper">
       <div class="header">
